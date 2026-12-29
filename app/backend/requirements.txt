@@ -26,5 +26,5 @@ httpx==0.28.0
 
 # ── Utilities ─────────────────────────────────────────────────
 python-dotenv==1.2.2
-python-multipart==0.0.20
+python-multipart==0.0.31
 anyio==4.14.2
